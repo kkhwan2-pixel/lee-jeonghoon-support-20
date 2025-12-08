@@ -92,9 +92,9 @@ export default function Profile() {
     ];
 
     return (
-        <section ref={sectionRef} className="relative py-8 md:py-12 bg-transparent">
+        <section ref={sectionRef} className="relative py-6 md:py-10 bg-transparent">
             <div className="container mx-auto px-4">
-                <h2 className="text-4xl md:text-5xl font-bold text-center mb-10">
+                <h2 className="text-4xl md:text-5xl font-bold text-center mb-6">
                     <span className="text-white">의원</span> <span className="text-ppp-red">소개</span>
                 </h2>
 

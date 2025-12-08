@@ -69,7 +69,7 @@ export default function NewsArticles() {
     ];
 
     return (
-        <section ref={sectionRef} className="relative py-8 md:py-12 bg-black">
+        <section ref={sectionRef} className="relative py-6 md:py-10 bg-black">
             <div className="container mx-auto px-4">
                 <h2 className="text-4xl md:text-5xl font-bold text-center mb-6">
                     <span className="text-white">언론</span> <span className="text-ppp-red">보도</span>
@@ -77,7 +77,7 @@ export default function NewsArticles() {
                 <p className="text-xl text-gray-400 text-center mb-2">
                     이정훈 의원의 의정 활동을 다룬 주요 기사
                 </p>
-                <p className="text-sm text-ppp-red text-center mb-8 flex items-center justify-center gap-2">
+                <p className="text-sm text-ppp-red text-center mb-6 flex items-center justify-center gap-2">
                     <span className="relative flex h-2 w-2">
                         <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-ppp-red opacity-75"></span>
                         <span className="relative inline-flex rounded-full h-2 w-2 bg-ppp-red"></span>

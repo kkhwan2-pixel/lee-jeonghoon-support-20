@@ -61,17 +61,17 @@ export default function SocialMedia() {
     ];
 
     return (
-        <section ref={sectionRef} className="relative py-8 md:py-12 bg-transparent">
+        <section ref={sectionRef} className="relative py-6 md:py-10 bg-transparent">
             <div className="container mx-auto px-4">
                 <h2 className="text-3xl md:text-5xl font-bold text-center mb-3">
                     <span className="text-ppp-red">이정훈</span><span className="text-white">과 소셜에서 만나요</span>
                 </h2>
-                <p className="text-base md:text-xl text-gray-400 text-center mb-8">
+                <p className="text-base md:text-xl text-gray-400 text-center mb-6">
                     다양한 소셜 미디어에서 소통합니다
                 </p>
 
                 {/* Social Icons Grid */}
-                <div className="flex flex-wrap justify-center gap-6 mb-10 max-w-3xl mx-auto">
+                <div className="flex flex-wrap justify-center gap-6 mb-8 max-w-3xl mx-auto">
                     {socialPlatforms.map((platform, index) => {
                         const Icon = platform.icon;
                         return (
