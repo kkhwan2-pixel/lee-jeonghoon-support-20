@@ -1,11 +1,12 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { scrollTriggerFadeIn, scrollTriggerStagger } from "@/lib/animations";
-import { Award, Briefcase, GraduationCap, Users } from "lucide-react";
+import { Award, Briefcase, GraduationCap, Users, ChevronDown } from "lucide-react";
 
 export default function Profile() {
+    const [isCareerOpen, setIsCareerOpen] = useState(false);
     const sectionRef = useRef<HTMLElement>(null);
     const imageRef = useRef<HTMLDivElement>(null);
     const logoRef = useRef<HTMLDivElement>(null);
@@ -91,9 +92,9 @@ export default function Profile() {
     ];
 
     return (
-        <section ref={sectionRef} className="relative py-12 md:py-16 bg-transparent">
+        <section ref={sectionRef} className="relative py-8 md:py-12 bg-transparent">
             <div className="container mx-auto px-4">
-                <h2 className="text-4xl md:text-5xl font-bold text-center mb-16">
+                <h2 className="text-4xl md:text-5xl font-bold text-center mb-10">
                     <span className="text-white">의원</span> <span className="text-ppp-red">소개</span>
                 </h2>
 
@@ -137,28 +138,43 @@ export default function Profile() {
                             <span className="text-ppp-red font-semibold">주민과 함께 호흡하는 젊은 정치인</span>
                         </p>
 
-                        {/* Career Timeline - Compact Grid */}
-                        <div className="mt-8">
-                            <h4 className="text-2xl font-bold text-white mb-6 flex items-center gap-2">
-                                <Award size={28} className="text-ppp-red" />
-                                주요 약력
-                            </h4>
-                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                                {careerItems.map((item, index) => {
-                                    const Icon = item.icon;
-                                    return (
-                                        <div
-                                            key={index}
-                                            className="career-item flex items-center gap-3 bg-gray-900/50 
+                        {/* Career Timeline - Compact Grid with Toggle */}
+                        <div className="mt-6">
+                            <button
+                                onClick={() => setIsCareerOpen(!isCareerOpen)}
+                                className="w-full flex items-center justify-between gap-2 text-2xl font-bold text-white mb-4 
+                                         bg-gray-900/50 border border-gray-800 p-4 rounded-lg hover:border-ppp-red/50 
+                                         transition-all duration-300"
+                            >
+                                <div className="flex items-center gap-2">
+                                    <Award size={24} className="text-ppp-red" />
+                                    <span>주요 약력</span>
+                                </div>
+                                <ChevronDown
+                                    size={24}
+                                    className={`text-ppp-red transition-transform duration-300 ${isCareerOpen ? 'rotate-180' : ''
+                                        }`}
+                                />
+                            </button>
+
+                            {isCareerOpen && (
+                                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 animate-fadeIn">
+                                    {careerItems.map((item, index) => {
+                                        const Icon = item.icon;
+                                        return (
+                                            <div
+                                                key={index}
+                                                className="career-item flex items-center gap-3 bg-gray-900/50 
                                border border-gray-800 p-3 rounded-lg hover:border-ppp-red/50 
                                transition-all duration-300"
-                                        >
-                                            <Icon size={18} className="text-ppp-red flex-shrink-0" />
-                                            <span className="text-sm md:text-base text-gray-200">{item.text}</span>
-                                        </div>
-                                    );
-                                })}
-                            </div>
+                                            >
+                                                <Icon size={18} className="text-ppp-red flex-shrink-0" />
+                                                <span className="text-sm md:text-base text-gray-200">{item.text}</span>
+                                            </div>
+                                        );
+                                    })}
+                                </div>
+                            )}
                         </div>
                     </div>
                 </div>
