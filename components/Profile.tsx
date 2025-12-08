@@ -120,7 +120,7 @@ export default function Profile() {
                                 src="/profile.jpg"
                                 alt="이정훈 의원"
                                 fill
-                                className="object-cover"
+                                className="object-contain"
                                 priority
                             />
                             <div className="absolute inset-0 bg-gradient-to-t from-ppp-red/20 to-transparent"></div>
