@@ -34,13 +34,6 @@ export default function DonationInfo() {
         >
             <div className="container mx-auto px-4">
 
-                {/* Disclaimer */}
-                <div className="text-center mb-6">
-                    <p className="text-sm text-gray-400 bg-gray-900/50 border border-gray-700 rounded-lg px-4 py-3 inline-block">
-                        ⚠️ 법인 · 단체 · 사업자 명의 후원불가
-                    </p>
-                </div>
-
                 <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
                     {/* Account Info Card */}
                     <div className="group relative bg-gradient-to-br from-ppp-red/20 to-transparent border border-ppp-red/30 
@@ -111,6 +104,13 @@ export default function DonationInfo() {
                                 </div>
                             </li>
                         </ul>
+
+                        {/* Disclaimer */}
+                        <div className="mt-6 pt-4 border-t border-gray-700">
+                            <p className="text-xs text-gray-400 text-center">
+                                ⚠️ 법인 · 단체 · 사업자 명의 후원불가
+                            </p>
+                        </div>
                     </div>
                 </div>
             </div>
