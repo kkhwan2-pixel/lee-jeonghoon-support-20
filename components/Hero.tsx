@@ -36,13 +36,13 @@ export default function Hero() {
     }, []);
 
     return (
-        <section className="relative pt-40 pb-10 flex items-center justify-center overflow-hidden">
+        <section className="relative pt-32 pb-6 flex items-center justify-center overflow-hidden">
             {/* Content */}
             <div className="relative z-10 container mx-auto px-4 text-center">
                 {/* Main Headline */}
                 <h1
                     ref={headlineRef}
-                    className="text-5xl md:text-7xl lg:text-8xl font-black mb-6 leading-tight"
+                    className="text-4xl md:text-7xl lg:text-8xl font-black mb-4 leading-tight"
                 >
                     <span className="text-white">이정훈과 함께하는</span>
                     <br />
@@ -52,7 +52,7 @@ export default function Hero() {
                 {/* Subheadline */}
                 <p
                     ref={subheadlineRef}
-                    className="text-xl md:text-2xl lg:text-3xl text-gray-300 mb-12 font-light"
+                    className="text-lg md:text-2xl lg:text-3xl text-gray-300 mb-8 font-light"
                 >
                     시민과 함께 성장하는 정치, <span className="text-white font-medium">정직한 의정활동</span>
                 </p>
