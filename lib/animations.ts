@@ -51,9 +51,9 @@ export const staggerFadeInUp = (elements: string | Element[], staggerDelay: numb
 
 export const scrollTriggerFadeIn = (element: string | Element) => {
     return gsap.from(element, {
-        y: 30,
+        y: 50,
         opacity: 0,
-        duration: 0.8,
+        duration: 1.2,
         ease: "power3.out",
         clearProps: "all",
         scrollTrigger: {
@@ -64,11 +64,11 @@ export const scrollTriggerFadeIn = (element: string | Element) => {
     });
 };
 
-export const scrollTriggerStagger = (elements: string | Element[], staggerDelay: number = 0.1) => {
+export const scrollTriggerStagger = (elements: string | Element[], staggerDelay: number = 0.15) => {
     return gsap.from(elements, {
-        y: 30,
+        y: 50,
         opacity: 0,
-        duration: 0.6,
+        duration: 1,
         stagger: staggerDelay,
         ease: "power3.out",
         clearProps: "all",

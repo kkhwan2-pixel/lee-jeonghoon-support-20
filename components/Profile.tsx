@@ -94,9 +94,6 @@ export default function Profile() {
     return (
         <section ref={sectionRef} className="relative py-6 md:py-10 bg-transparent">
             <div className="container mx-auto px-4">
-                <h2 className="text-4xl md:text-5xl font-bold text-center mb-6">
-                    <span className="text-white">의원</span> <span className="text-ppp-red">소개</span>
-                </h2>
 
                 <div className="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto items-center">
                     {/* Profile Image Column */}

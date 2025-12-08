@@ -33,9 +33,13 @@ export default function DonationInfo() {
             className="relative py-6 md:py-10 bg-transparent"
         >
             <div className="container mx-auto px-4">
-                <h2 className="text-4xl md:text-5xl font-bold text-center mb-6">
-                    <span className="text-white">후원</span> <span className="text-ppp-red">안내</span>
-                </h2>
+
+                {/* Disclaimer */}
+                <div className="text-center mb-6">
+                    <p className="text-sm text-gray-400 bg-gray-900/50 border border-gray-700 rounded-lg px-4 py-3 inline-block">
+                        ⚠️ 법인 · 단체 · 사업자 명의 후원불가
+                    </p>
+                </div>
 
                 <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
                     {/* Account Info Card */}
@@ -81,38 +85,29 @@ export default function DonationInfo() {
 
                         <ul className="space-y-5">
                             <li className="benefit-item flex items-start gap-3">
-                                <CheckCircle size={24} className="text-ppp-red flex-shrink-0 mt-1" />
+                                <CheckCircle size={20} className="text-ppp-red flex-shrink-0 mt-0.5" />
                                 <div>
-                                    <h4 className="text-xl font-bold text-white mb-1">
+                                    <h4 className="text-base md:text-lg font-bold text-white">
                                         10만원까지 <span className="text-ppp-red">전액 세액공제</span>
                                     </h4>
-                                    <p className="text-gray-400 text-sm">
-                                        연말정산 시 납부한 세금에서 전액 환급받습니다
-                                    </p>
                                 </div>
                             </li>
 
                             <li className="benefit-item flex items-start gap-3">
-                                <CheckCircle size={24} className="text-ppp-red flex-shrink-0 mt-1" />
+                                <CheckCircle size={20} className="text-ppp-red flex-shrink-0 mt-0.5" />
                                 <div>
-                                    <h4 className="text-xl font-bold text-white mb-1">
-                                        10만원 초과분 <span className="text-ppp-red">소득공제 가능</span>
+                                    <h4 className="text-base md:text-lg font-bold text-white">
+                                        10만원 초과분 <span className="text-ppp-red">15% 세액공제</span>
                                     </h4>
-                                    <p className="text-gray-400 text-sm">
-                                        15% 세액공제 또는 소득공제 혜택 적용
-                                    </p>
                                 </div>
                             </li>
 
                             <li className="benefit-item flex items-start gap-3">
-                                <CheckCircle size={24} className="text-ppp-red flex-shrink-0 mt-1" />
+                                <CheckCircle size={20} className="text-ppp-red flex-shrink-0 mt-0.5" />
                                 <div>
-                                    <h4 className="text-xl font-bold text-white mb-1">
+                                    <h4 className="text-base md:text-lg font-bold text-white">
                                         개인 연간 <span className="text-ppp-red">100만원 한도</span>
                                     </h4>
-                                    <p className="text-gray-400 text-sm">
-                                        1인당 최대 기부 가능 금액
-                                    </p>
                                 </div>
                             </li>
                         </ul>

@@ -10,11 +10,11 @@ export default function Hero() {
             // Headline animation
             if (headlineRef.current) {
                 gsap.from(headlineRef.current, {
-                    y: 100,
+                    y: 80,
                     opacity: 0,
-                    duration: 1.2,
+                    duration: 1.5,
                     ease: "power4.out",
-                    delay: 0.3,
+                    delay: 0.2,
                     clearProps: "all",
                 });
             }
@@ -22,11 +22,11 @@ export default function Hero() {
             // Subheadline animation
             if (subheadlineRef.current) {
                 gsap.from(subheadlineRef.current, {
-                    y: 50,
+                    y: 40,
                     opacity: 0,
-                    duration: 1,
+                    duration: 1.2,
                     ease: "power3.out",
-                    delay: 0.7,
+                    delay: 0.5,
                     clearProps: "all",
                 });
             }
@@ -36,7 +36,7 @@ export default function Hero() {
     }, []);
 
     return (
-        <section className="relative pt-28 pb-2 flex items-center justify-center overflow-hidden">
+        <section className="relative pt-24 pb-1 flex items-center justify-center overflow-hidden">
             {/* Content */}
             <div className="relative z-10 container mx-auto px-4 text-center">
                 {/* Main Headline */}
